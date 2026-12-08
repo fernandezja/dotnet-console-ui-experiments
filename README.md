@@ -7,10 +7,24 @@ A collection of .NET console UI experiments featuring loading animations, Unicod
 
 ## Examples
 
-Each example is a single-file app (no `.csproj` or solution). Run it directly from the repository root:
+Each example is a single-file app (no `.csproj` or solution). Run it directly from the repository root.
 
-| Example | Run |
-|---|---|
-| Braille spinner (press any key to stop) | `dotnet run .\src\01-spinner-braille\01-spinner-braille.cs` |
+### 01 - Spinner braille
+
+A simple braille spinner that runs until you press any key.
+
+```powershell
+dotnet run .\src\01-spinner-braille\01-spinner-braille.cs
+```
 
 ![01-spinner-braille](assets/01-spinner-braille.gif)
+
+### 02 - Spinner styles
+
+Seven spinner styles (Braille, Dots, Circle, Classic, Blocks, Pulse, Arrows) animated at once, one per line. Press any key to stop.
+
+```powershell
+dotnet run .\src\02-spinner-styles\02-spinner-styles.cs
+```
+
+![02-spinner-styles](assets/02-spinner-styles.gif)
