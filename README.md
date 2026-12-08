@@ -28,3 +28,13 @@ dotnet run .\src\02-spinner-styles\02-spinner-styles.cs
 ```
 
 ![02-spinner-styles](assets/02-spinner-styles.gif)
+
+### 03 - Spectre.Console spinners
+
+Every spinner included in `Spectre.Console` (`Spinner.Known`) animated at once. Press any key to stop.
+
+```powershell
+dotnet run .\src\03-spectre-console-spinners\03-spectre-console-spinners.cs
+```
+
+![03-spectre-console-spinners](assets/03-spectre-console-spinners.gif)
