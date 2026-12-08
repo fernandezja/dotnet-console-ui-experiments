@@ -12,3 +12,5 @@ Each example is a single-file app (no `.csproj` or solution). Run it directly fr
 | Example | Run |
 |---|---|
 | Braille spinner (press any key to stop) | `dotnet run .\src\01-spinner-braille\01-spinner-braille.cs` |
+
+![01-spinner-braille](assets/01-spinner-braille.gif)

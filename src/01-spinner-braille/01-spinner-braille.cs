@@ -10,6 +10,8 @@ try
 {
     int i = 0;
 
+    Console.WriteLine(" ");
+
     while (!Console.KeyAvailable)
     {
         Console.ForegroundColor = ConsoleColor.Yellow;
